@@ -1,0 +1,21 @@
+{
+  "id": "0002_lock",
+  "v":"0.0.2",
+  "title": {
+    "zh_hk": "手搖鎖匙扣2",
+    "zh_tw": "手搖鑰匙圈2",
+    "zh": "手摇钥匙扣2",
+    "en": "Shake the Keychain2"
+  },
+  "description": {
+    "zh_hk": "搖下部手機，搖出六個號碼。",
+    "zh_tw": "搖動手機，搖出六個號碼。",
+    "zh": "摇动手机，摇出六个号码。",
+    "en": "Shake your phone to draw six numbers."
+  },
+  "cover": "cover.webp",
+  "images": [
+    "preview_01.webp",
+    "preview_02.webp"
+  ]
+}
